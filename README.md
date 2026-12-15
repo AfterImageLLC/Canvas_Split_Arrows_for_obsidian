@@ -2,6 +2,8 @@
 
 Split a double-headed arrow on an Obsidian Canvas (`A ↔ B`) into two one-way arrows (`A → B` and `B → A`) drawn side by side, so you can click, label, recolor or delete each direction on its own.
 
+[![Buy me a coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/JianyuLi)
+
 [中文说明](#中文说明)
 
 ## Features
