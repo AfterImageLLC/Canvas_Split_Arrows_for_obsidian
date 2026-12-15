@@ -33,6 +33,12 @@ I built this plugin while studying AI with Obsidian Canvas, where I draw how ide
 
 This plugin is free and always will be. It does not require the course.
 
+## Support
+
+If this plugin saves you time, you can [buy me a coffee](https://buymeacoffee.com/JianyuLi). Thank you!
+
+[![Buy me a coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/JianyuLi)
+
 ## License
 
 [MIT](LICENSE)
@@ -63,3 +69,7 @@ This plugin is free and always will be. It does not require the course.
 这个插件是我用 Obsidian 白板学 AI、画知识之间的关系时做的，经常需要两个方向的箭头。我还做了一门课「单一智能体搭建初级课程」：用你自己的 AI 工具和一个 Obsidian 知识库，每天一节学 AI，最后不写代码、搭出一个能帮你干活的智能体。课程的知识库里自带这个插件。课程信息之后会放在 [after-image.com](https://after-image.com)。
 
 插件永久免费，不需要购买课程也能完整使用。
+
+### 打赏支持
+
+如果这个插件帮到了你，欢迎[请我喝杯咖啡](https://buymeacoffee.com/JianyuLi)，谢谢！
